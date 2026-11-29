@@ -1,0 +1,21 @@
+# Mailcow configuration and secrets (generated on the VPS)
+mailcow.conf
+.env
+*.env
+
+# Local keys, certificates, and backups
+*.pem
+*.key
+*.crt
+*.p12
+*.sql
+*.sql.gz
+*.tar
+*.tar.gz
+backup/
+backups/
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+*.swp
